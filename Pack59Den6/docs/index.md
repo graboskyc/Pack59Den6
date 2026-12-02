@@ -71,12 +71,20 @@ Week one welcome information can be found [here](https://1drv.ms/w/c/e941dad9e39
 * ##### First Aid
     * _Required_
     * [Scouting.org Adventure](https://www.scouting.org/cub-scout-adventures/first-aid/)
-       * With permission from your parent or legal guardian, watch the Protect Yourself Rules video for the Arrow of Light rank.
+       * With permission from your parent or legal guardian, [watch the Protect Yourself Rules video](https://vimeo.com/325064315) for the Arrow of Light rank.
+       * Fill out a [emergency contact sheet](https://filestore.scouting.org/filestore/cubscouts/adventure-resources/aol/AOL%20First%20Aid%202%20Emergency%20Contact%20Information.pdf)
        * Explain what you should do if you encounter someone in need of first aid.
-       * Demonstrate what to do for hurry cases of first aid: serious bleeding, heart attack or sudden cardiac arrest, stopped breathing, stroke, poisoning.
-       * Demonstrate how to help a choking victim.
-       * Demonstrate how to treat shock.
-       * Demonstrate how to treat the following: cuts and scratches, burns and scalds, bites and stings of insects and animals, and nosebleed.
+           * **Check**. Make sure the scene is safe before approaching. You can’t help anyone if you become a victim yourself.  
+           * **Calm down and think.** Take a couple of seconds to assess the situation and decide what needs to be done. Staying calm may be hard to do, but it’s important. The victim will feel better knowing you are in control, and you will be able to make better decisions than if you were panicked.  
+           * **Call.** If the victim seems badly hurt, send someone to call for medical help. If no one is there to do that, call for help and offer to assist the victim.  
+           * **Care.** Explain that you know first aid and get permission to treat the victim before doing anything else. When sending someone to get help, point at a specific person and say something like, “Juan, go call 911 and ask for an ambulance.” Don’t assume everybody knows what to do.  
+           * **Do not move** a badly hurt person unless they are in further danger. It may be necessary to move a person if there is a nearby fire or if the person is lying in the road. But never move an injured person unless it is absolutely necessary. Check the victim for “hurry cases.”  
+           * Treat the victim for shock. 
+       * Demonstrate what to do for hurry cases of first aid: serious bleeding, heart attack or sudden cardiac arrest, stopped breathing, stroke, poisoning by visiting a Fire Station. What do they say a Cub should do?
+       * Demonstrate how to help a choking victim by visiting a Fire Station. What do they say a Cub should do?
+       * Demonstrate how to treat shock by visiting a Fire Station. What do they say a Cub should do?
+          * Call 911, lay on back, raise feet slightly if no injuries, if weather cool, cover, if hot do not,do not give anything to eat or drink, stay until help arrives
+       * Demonstrate how to treat the following: cuts and scratches, burns and scalds, bites and stings of insects and animals, and nosebleed by visiting a Fire Station. What do they say a Cub should do?
        * Make a personal first-aid kit. Demonstrate the proper use of each item in your first-aid kit.
 
 * ##### Duty To God
